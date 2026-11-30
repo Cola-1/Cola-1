@@ -37,8 +37,8 @@
      src="https://avatars.githubusercontent.com/u/45090349?v=4" />
 
 <p>&emsp;&emsp;
-  Hi, I'm <strong>Yangle Liu</strong>, a M.S. student in
-  <strong>ECE at CMU</strong>.
+  Hi, I'm <strong>Yangle Liu</strong>, a student in
+  <strong>CS at University of Liverpool</strong>.
   My research interests lie in <strong>Agentic AI, Large Language Models and Computer Vision</strong>.
 </p>
 
